@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+__pycache__/
+chromedriver*
+# Never commit real contact lists
+*.csv
+!sample_contacts.csv
